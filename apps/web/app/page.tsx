@@ -6,7 +6,7 @@ type Props = Omit<ImageProps, "src"> & {
   srcLight: string;
   srcDark: string;
 };
-
+//getStaticSideProps, getServerSideProps do this in next js
 const ThemeImage = (props: Props) => {
   const { srcLight, srcDark, ...rest } = props;
 
